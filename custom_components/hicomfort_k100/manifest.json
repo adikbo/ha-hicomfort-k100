@@ -1,0 +1,12 @@
+{
+  "domain": "hicomfort_k100",
+  "name": "Hi, Comfort K100",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://www.hi-comfort.com/en/k100",
+  "iot_class": "cloud_polling",
+  "requirements": [
+    "pycognito==2024.5.1"
+  ],
+  "version": "0.3.0"
+}

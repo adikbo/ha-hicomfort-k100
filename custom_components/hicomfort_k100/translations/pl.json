@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Hi, Comfort K100",
+        "data": {
+          "username": "Adres e-mail",
+          "password": "Hasło"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Nie udało się połączyć z chmurą.",
+      "invalid_auth": "Nieprawidłowe dane logowania.",
+      "no_boiler": "Nie znaleziono kotła."
+    },
+    "abort": {
+      "already_configured": "To konto jest już dodane."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Hi, Comfort K100",
+        "data": {
+          "username": "Email",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to connect to the cloud.",
+      "invalid_auth": "Invalid credentials.",
+      "no_boiler": "No boiler found."
+    },
+    "abort": {
+      "already_configured": "Account already configured."
+    }
+  }
+}
